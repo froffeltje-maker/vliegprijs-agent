@@ -294,7 +294,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMDItMDYoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-21T23:17:09+00:00",
+  "gecontroleerd": "2026-12-25T15:49:15+00:00",
   "bevestigd": null
  },
  "AMS-TRD-2027-01-29-2027-02-06": {
@@ -497,7 +497,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAmoFEgNEVVNyBRIDT1NEGhwSCjIwMjctMDItMTIoAmoFEgNPU0RyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-23T02:38:24+00:00",
+  "gecontroleerd": "2026-12-25T16:13:04+00:00",
   "bevestigd": null
  },
  "DUS-TRD-2027-02-05-2027-02-12": {
@@ -512,7 +512,7 @@
    "KLM"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAmoFEgNEVVNyBRIDVFJEGhwSCjIwMjctMDItMTIoAmoFEgNUUkRyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-23T02:39:24+00:00",
+  "gecontroleerd": "2026-12-25T16:14:04+00:00",
   "bevestigd": "2026-12-10T10:42:57+00:00"
  },
  "AMS-OSD-2027-02-05-2027-02-13": {
@@ -540,7 +540,7 @@
    "KLM"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAmoFEgNBTVNyBRIDVFJEGhwSCjIwMjctMDItMTMoAmoFEgNUUkRyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:08:01+00:00",
+  "gecontroleerd": "2026-12-25T15:57:49+00:00",
   "bevestigd": "2026-12-10T10:44:23+00:00"
  },
  "DUS-OSD-2027-02-05-2027-02-13": {
@@ -637,7 +637,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMDItMTUoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:18:14+00:00",
+  "gecontroleerd": "2026-12-25T16:04:59+00:00",
   "bevestigd": null
  },
  "AMS-TRD-2027-02-05-2027-02-15": {
@@ -650,7 +650,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAmoFEgNBTVNyBRIDVFJEGhwSCjIwMjctMDItMTUoAmoFEgNUUkRyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:10:39+00:00",
+  "gecontroleerd": "2026-12-25T15:59:08+00:00",
   "bevestigd": null
  },
  "DUS-OSD-2027-02-05-2027-02-15": {
@@ -663,7 +663,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAmoFEgNEVVNyBRIDT1NEGhwSCjIwMjctMDItMTUoAmoFEgNPU0RyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:11:40+00:00",
+  "gecontroleerd": "2026-12-25T16:00:08+00:00",
   "bevestigd": null
  },
  "DUS-TRD-2027-02-05-2027-02-15": {
@@ -709,7 +709,7 @@
    "KLM"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAmoFEgNBTVNyBRIDVFJEGhwSCjIwMjctMDItMTkoAmoFEgNUUkRyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:18:21+00:00",
+  "gecontroleerd": "2026-12-25T16:06:00+00:00",
   "bevestigd": "2026-12-22T16:18:21+00:00"
  },
  "DUS-OSD-2027-02-12-2027-02-19": {
@@ -737,7 +737,7 @@
    "Norwegian"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAmoFEgNEVVNyBRIDVFJEGhwSCjIwMjctMDItMTkoAmoFEgNUUkRyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:15:48+00:00",
+  "gecontroleerd": "2026-12-25T16:02:21+00:00",
   "bevestigd": "2026-12-22T16:15:48+00:00"
  },
  "AMS-OSD-2027-02-12-2027-02-20": {
@@ -780,7 +780,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAmoFEgNEVVNyBRIDT1NEGhwSCjIwMjctMDItMjAoAmoFEgNPU0RyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:19:21+00:00",
+  "gecontroleerd": "2026-12-25T16:07:00+00:00",
   "bevestigd": null
  },
  "DUS-TRD-2027-02-12-2027-02-20": {
@@ -823,7 +823,7 @@
    "Scandinavian Airlines"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAmoFEgNBTVNyBRIDVFJEGhwSCjIwMjctMDItMjEoAmoFEgNUUkRyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:15:55+00:00",
+  "gecontroleerd": "2026-12-25T16:03:22+00:00",
   "bevestigd": "2026-12-22T16:15:55+00:00"
  },
  "DUS-OSD-2027-02-12-2027-02-21": {
@@ -905,7 +905,7 @@
    "Norwegian"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAmoFEgNEVVNyBRIDVFJEGhwSCjIwMjctMDItMjIoAmoFEgNUUkRyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:20:40+00:00",
+  "gecontroleerd": "2026-12-25T16:08:01+00:00",
   "bevestigd": "2026-12-22T16:20:40+00:00"
  },
  "AMS-OSD-2027-02-19-2027-02-26": {
@@ -920,7 +920,7 @@
    "Scandinavian Airlines"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMDItMjYoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:21:41+00:00",
+  "gecontroleerd": "2026-12-25T16:09:01+00:00",
   "bevestigd": "2026-12-22T16:21:41+00:00"
  },
  "AMS-TRD-2027-02-19-2027-02-26": {
@@ -978,7 +978,7 @@
    "Scandinavian Airlines"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMDItMjcoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:22:42+00:00",
+  "gecontroleerd": "2026-12-25T16:10:02+00:00",
   "bevestigd": "2026-12-22T16:22:42+00:00"
  },
  "AMS-TRD-2027-02-19-2027-02-27": {
@@ -1744,7 +1744,7 @@
    "Norwegian"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMDgoAmoFEgNEVVNyBRIDVFJEGhwSCjIwMjctMTAtMTcoAmoFEgNUUkRyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T06:50:36+00:00",
+  "gecontroleerd": "2026-12-25T15:50:15+00:00",
   "bevestigd": "2026-12-09T04:56:22+00:00"
  },
  "AMS-OSD-2027-10-08-2027-10-18": {
@@ -1813,7 +1813,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMTUoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMTAtMjIoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T07:05:15+00:00",
+  "gecontroleerd": "2026-12-25T15:54:17+00:00",
   "bevestigd": null
  },
  "AMS-TRD-2027-10-15-2027-10-22": {
@@ -2033,7 +2033,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMTAtMjkoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T06:57:52+00:00",
+  "gecontroleerd": "2026-12-25T15:51:16+00:00",
   "bevestigd": null
  },
  "AMS-TRD-2027-10-22-2027-10-29": {
@@ -2061,7 +2061,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNEVVNyBRIDT1NEGhwSCjIwMjctMTAtMjkoAmoFEgNPU0RyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T06:58:53+00:00",
+  "gecontroleerd": "2026-12-25T15:52:16+00:00",
   "bevestigd": null
  },
  "DUS-TRD-2027-10-22-2027-10-29": {
@@ -2141,7 +2141,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNBTVNyBRIDT1NEGhwSCjIwMjctMTAtMzEoAmoFEgNPU0RyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-23T02:37:05+00:00",
+  "gecontroleerd": "2026-12-25T16:12:03+00:00",
   "bevestigd": null
  },
  "AMS-TRD-2027-10-22-2027-10-31": {
@@ -2208,7 +2208,7 @@
    "Norwegian"
   ],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNBTVNyBRIDVFJEGhwSCjIwMjctMTEtMDEoAmoFEgNUUkRyBRIDQU1TQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T16:04:10+00:00",
+  "gecontroleerd": "2026-12-25T15:55:36+00:00",
   "bevestigd": "2026-12-22T16:04:10+00:00"
  },
  "DUS-OSD-2027-10-22-2027-11-01": {
@@ -2221,7 +2221,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNEVVNyBRIDT1NEGhwSCjIwMjctMTEtMDEoAmoFEgNPU0RyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-22T07:04:14+00:00",
+  "gecontroleerd": "2026-12-25T15:53:17+00:00",
   "bevestigd": null
  },
  "DUS-TRD-2027-10-22-2027-11-01": {
@@ -2433,7 +2433,7 @@
   "prijs": null,
   "maatschappijen": [],
   "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjkoAmoFEgNEVVNyBRIDT1NEGhwSCjIwMjctMTEtMDgoAmoFEgNPU0RyBRIDRFVTQgEBSAGYAQE=&hl=nl&curr=EUR",
-  "gecontroleerd": "2026-12-23T02:34:16+00:00",
+  "gecontroleerd": "2026-12-25T16:11:02+00:00",
   "bevestigd": null
  },
  "DUS-TRD-2027-10-29-2027-11-08": {
